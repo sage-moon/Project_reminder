@@ -1,0 +1,9 @@
+/build/
+/out/
+/dist/
+/target/
+/.gradle/
+/.idea/
+/node_modules/
+*.log
+.DS_Store
